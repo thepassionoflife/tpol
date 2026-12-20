@@ -18,33 +18,34 @@ html, body {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  background: #064d08;
+  background: #064b08;
 }
 
 .poster {
-  position: fixed;
-  inset: 0;
+  position: relative;
   width: 100%;
-  height: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
 }
 
 .poster img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: fill;
-  display: block;
 }
 
 .menu a {
   position: absolute;
   display: block;
-  z-index: 2;
+  z-index: 5;
 }
 
 /* ABOUT US */
 .about {
   left: 3%;
-  top: 4.5%;
+  top: 4.3%;
   width: 27%;
   height: 4%;
 }
@@ -52,32 +53,32 @@ html, body {
 /* OUR DOGS */
 .dogs {
   left: 32%;
-  top: 4.5%;
-  width: 28%;
+  top: 4.3%;
+  width: 27%;
   height: 4%;
 }
 
 /* BREED BY US */
 .breed {
   left: 63%;
-  top: 4.5%;
-  width: 34%;
+  top: 4.3%;
+  width: 35%;
   height: 4%;
 }
 
 /* PUPPIES */
 .puppies {
-  left: 18%;
-  top: 9%;
-  width: 32%;
+  left: 19%;
+  top: 8.8%;
+  width: 28%;
   height: 4%;
 }
 
 /* CONTACT */
 .contact {
   left: 52%;
-  top: 9%;
-  width: 32%;
+  top: 8.8%;
+  width: 29%;
   height: 4%;
 }
 </style>
@@ -87,14 +88,32 @@ html, body {
 
 <div class="poster">
 
-  <img src="naslovna.png" alt="THE PASSION OF LIFE DJT KENNEL FCI 6038">
+  <img
+    src="https://raw.githubusercontent.com/thepassionoflife/tpol/main/file_0000000035bc824692be6278ac54503d.png"
+    alt="THE PASSION OF LIFE DJT KENNEL FCI 6038">
 
   <div class="menu">
-    <a class="about" href="aboutus.html" aria-label="About Us"></a>
-    <a class="dogs" href="ourdogs.html" aria-label="Our Dogs"></a>
-    <a class="breed" href="breedbyus.html" aria-label="Breed By Us"></a>
-    <a class="puppies" href="puppies.html" aria-label="Puppies"></a>
-    <a class="contact" href="contact.html" aria-label="Contact"></a>
+
+    <a class="about"
+       href="aboutus.html"
+       aria-label="About Us"></a>
+
+    <a class="dogs"
+       href="ourdogs.html"
+       aria-label="Our Dogs"></a>
+
+    <a class="breed"
+       href="breedbyus.html"
+       aria-label="Breed By Us"></a>
+
+    <a class="puppies"
+       href="puppies.html"
+       aria-label="Puppies"></a>
+
+    <a class="contact"
+       href="contact.html"
+       aria-label="Contact"></a>
+
   </div>
 
 </div>
