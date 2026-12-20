@@ -18,88 +18,84 @@ html, body {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  background: #005000;
+  background: #064d08;
 }
 
-.stage {
-  position: relative;
-  width: 100vw;
-  height: 100vh;
-  height: 100svh;
-  overflow: hidden;
-}
-
-.stage img {
+.poster {
+  position: fixed;
+  inset: 0;
   width: 100%;
   height: 100%;
-  display: block;
-  object-fit: fill;
 }
 
-/* Nevidljivi linkovi preko menija na slici */
-.stage a {
+.poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  display: block;
+}
+
+.menu a {
   position: absolute;
   display: block;
-  background: transparent;
-  z-index: 5;
+  z-index: 2;
 }
 
-/* Gornji red */
+/* ABOUT US */
 .about {
-  left: 2%;
+  left: 3%;
   top: 4.5%;
-  width: 29%;
-  height: 4.5%;
+  width: 27%;
+  height: 4%;
 }
 
+/* OUR DOGS */
 .dogs {
-  left: 34%;
+  left: 32%;
   top: 4.5%;
-  width: 30%;
-  height: 4.5%;
+  width: 28%;
+  height: 4%;
 }
 
+/* BREED BY US */
 .breed {
-  left: 66%;
+  left: 63%;
   top: 4.5%;
-  width: 33%;
-  height: 4.5%;
+  width: 34%;
+  height: 4%;
 }
 
-/* Donji red */
+/* PUPPIES */
 .puppies {
-  left: 17%;
-  top: 9.2%;
-  width: 31%;
-  height: 4.5%;
+  left: 18%;
+  top: 9%;
+  width: 32%;
+  height: 4%;
 }
 
+/* CONTACT */
 .contact {
   left: 52%;
-  top: 9.2%;
-  width: 31%;
-  height: 4.5%;
+  top: 9%;
+  width: 32%;
+  height: 4%;
 }
 </style>
 </head>
 
 <body>
 
-<div class="stage">
+<div class="poster">
 
-<img
-src="https://raw.githubusercontent.com/thepassionoflife/tpol/main/file_00000000d6a88246b1ea8fa897605ab1.png"
-alt="THE PASSION OF LIFE DJT KENNEL FCI 6038">
+  <img src="naslovna.png" alt="THE PASSION OF LIFE DJT KENNEL FCI 6038">
 
-<a class="about" href="aboutus.html" aria-label="About Us"></a>
-
-<a class="dogs" href="ourdogs.html" aria-label="Our Dogs"></a>
-
-<a class="breed" href="breedbyus.html" aria-label="Breed By Us"></a>
-
-<a class="puppies" href="puppies.html" aria-label="Puppies"></a>
-
-<a class="contact" href="contact.html" aria-label="Contact"></a>
+  <div class="menu">
+    <a class="about" href="aboutus.html" aria-label="About Us"></a>
+    <a class="dogs" href="ourdogs.html" aria-label="Our Dogs"></a>
+    <a class="breed" href="breedbyus.html" aria-label="Breed By Us"></a>
+    <a class="puppies" href="puppies.html" aria-label="Puppies"></a>
+    <a class="contact" href="contact.html" aria-label="Contact"></a>
+  </div>
 
 </div>
 
