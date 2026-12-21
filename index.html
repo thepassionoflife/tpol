@@ -30,45 +30,59 @@ html, body {
 }
 
 .poster img {
+    display: block;
     width: 100%;
     height: 100%;
-    display: block;
     object-fit: fill;
 }
 
-.menu {
+.menu a {
     position: absolute;
-    top: 0.4%;
-    left: 0;
-    width: 100%;
-    height: 5%;
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
+    top: 0;
+    height: 7%;
+    display: block;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 5px;
     z-index: 5;
 }
 
-.menu a {
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #f5d783;
-    text-decoration: none;
-    font-family: Georgia, serif;
-    font-weight: bold;
-    font-size: clamp(9px, 2.8vw, 18px);
-    white-space: nowrap;
-    padding: 0 2px;
-    border: 2px solid transparent;
-    border-radius: 5px;
+.home {
+    left: 0%;
+    width: 13%;
 }
+
+.about {
+    left: 12%;
+    width: 17%;
+}
+
+.dogs {
+    left: 28%;
+    width: 17%;
+}
+
+.breed {
+    left: 44%;
+    width: 20%;
+}
+
+.puppies {
+    left: 63%;
+    width: 18%;
+}
+
+.contact {
+    left: 81%;
+    width: 19%;
+}
+
+/* ZLATNI OKVIR AKTIVNE STRANICE */
 
 .menu a.active {
     border: 2px solid #e5bd55;
-    box-shadow: 0 0 7px #e5bd55;
+    box-shadow: 0 0 8px #e5bd55;
 }
-
 </style>
 </head>
 
@@ -83,21 +97,33 @@ alt="THE PASSION OF LIFE DJT KENNEL FCI 6038"
 
 <nav class="menu">
 
-<a class="active" href="index.html">HOME</a>
+<a class="home" href="index.html" aria-label="HOME"></a>
 
-<a href="aboutus.html">ABOUT US</a>
+<a class="about" href="aboutus.html" aria-label="ABOUT US"></a>
 
-<a href="ourdogs.html">OUR DOGS</a>
+<a class="dogs" href="ourdogs.html" aria-label="OUR DOGS"></a>
 
-<a href="breedbyus.html">BREED BY US</a>
+<a class="breed" href="breedbyus.html" aria-label="BREED BY US"></a>
 
-<a href="puppies.html">PUPPIES</a>
+<a class="puppies" href="puppies.html" aria-label="PUPPIES"></a>
 
-<a href="contact.html">CONTACT</a>
+<a class="contact" href="contact.html" aria-label="CONTACT"></a>
 
 </nav>
 
 </div>
+
+<script>
+const currentPage = location.pathname.split("/").pop() || "index.html";
+
+document.querySelectorAll(".menu a").forEach(link => {
+    const linkPage = link.getAttribute("href");
+
+    if (linkPage === currentPage) {
+        link.classList.add("active");
+    }
+});
+</script>
 
 </body>
 </html>
