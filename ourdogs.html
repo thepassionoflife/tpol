@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>OUR DOGS - THE PASSION OF LIFE</title>
+<title>BREED BY US - THE PASSION OF LIFE</title>
 
 <style>
 * {
@@ -30,7 +30,8 @@ h1 {
 
 .dog {
     max-width: 650px;
-    margin: auto;
+    width: 100%;
+    margin: 0 auto 18px;
     padding: 12px;
     background: #21452e;
     border: 1px solid #46694d;
@@ -38,11 +39,15 @@ h1 {
     box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
 
+/* Sve slike iste veličine kao originalni Neo */
 .dog img {
     display: block;
     width: 100%;
     max-width: 350px;
+    aspect-ratio: 1 / 1;
     height: auto;
+    object-fit: cover;
+    object-position: center;
     margin: 0 auto 14px;
     border-radius: 9px;
     border: 1px solid #56775a;
@@ -71,32 +76,8 @@ h1 {
     font-weight: bold;
 }
 
-.results-title {
-    font-size: 15px;
-    font-weight: bold;
-    color: white;
-    margin: 13px 0 7px;
-    padding: 0;
-}
-
-.result {
-    color: #c5e6a5;
-    font-size: 15px;
-    font-weight: bold;
-    line-height: 1.3;
-    padding: 5px 0;
-    margin: 0;
-    border: none;
-}
-
-.other {
-    margin-top: 7px !important;
-}
-
 @media (max-width: 380px) {
-    .info p,
-    .result,
-    .results-title {
+    .info p {
         font-size: 13px;
     }
 
@@ -109,51 +90,50 @@ h1 {
 
 <body>
 
-<h1>OUR DOGS</h1>
+<h1>BREED BY US</h1>
 
+<!-- JAGUAR -->
 <div class="dog">
-
-<img src="FB_IMG_1797430731687.jpg" alt="Nero The Passion Of Life">
-
-<div class="info">
-
-<p>
-<span class="label">DOG'S NAME:</span>
-<span class="value">NERO THE PASSION OF LIFE</span>
-</p>
-
-<p>
-<span class="label">SIRE:</span>
-<span class="value">JOKER THE PASSION OF LIFE</span>
-</p>
-
-<p>
-<span class="label">DAM:</span>
-<span class="value">KIKI THE PASSION OF LIFE</span>
-</p>
-
-<p>
-<span class="label">DATE OF BIRTH:</span>
-<span class="value">16.04.2024.</span>
-</p>
-
-<div class="results-title">
-TITLES & RESULTS:
+    <img src="IMG_20261220_132106.png" alt="New Dog">
+    <div class="info">
+        <p>
+            <span class="label">DOG'S NAME:</span>
+            <span class="value">CHB INT CHT INT JAGUAR THE PASSION OF LIFE</span>
+        </p>
+    </div>
 </div>
 
-<p class="result">4XCAC CACIB RCACIB BOB</p>
-<p class="result">3XCACT 2XCACIT 8XINR IINR 5M NG</p>
-<p class="result">CHAMPION IN BEAUTY OF SERBIA</p>
-<p class="result">CHAMPION IN WORK OF SERBIA</p>
-<p class="result">CHAMPION IN WORK OF SLOVAKIA</p>
-<p class="result">CHAMPION IN WORK INTERNATIONAL</p>
-
-<p class="other">
-<span class="label">OTHER:</span>
-<span class="value">PLL/NN MYO/NN 38.5CM</span>
-</p>
-
+<!-- NEO - ORIGINALNA FOTOGRAFIJA -->
+<div class="dog">
+    <img src="FB_IMG_1797533802282.jpg" alt="Neo">
+    <div class="info">
+        <p>
+            <span class="label">DOG'S NAME:</span>
+            <span class="value">CHB INT CHT NEO THE PASSION OF LIFE</span>
+        </p>
+    </div>
 </div>
+
+<!-- FANTA -->
+<div class="dog">
+    <img src="FB_IMG_1797432517912.jpg" alt="Fanta">
+    <div class="info">
+        <p>
+            <span class="label">DOG'S NAME:</span>
+            <span class="value">CHB FANTA THE PASSION OF LIFE</span>
+        </p>
+    </div>
+</div>
+
+<!-- NEKTARINA -->
+<div class="dog">
+    <img src="FB_IMG_1797521528949.jpg" alt="Nektarina">
+    <div class="info">
+        <p>
+            <span class="label">DOG'S NAME:</span>
+            <span class="value">NEKTARINA THE PASSION OF LIFE</span>
+        </p>
+    </div>
 </div>
 
 </body>
