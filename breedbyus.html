@@ -39,14 +39,14 @@ h1 {
   box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
 
-/* Sve slike iste veličine, Neo ostaje kao ranije */
+/* Originalna kvadratna velicina kao Neo */
 .dog img {
   display: block;
   width: 100%;
   max-width: 350px;
+  aspect-ratio: 1 / 1;
   height: auto;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
   margin: 0 auto 14px;
   border-radius: 9px;
