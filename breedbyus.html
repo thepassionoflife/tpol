@@ -37,6 +37,8 @@ h1 {
   border: 1px solid #46694d;
   border-radius: 13px;
   box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 480px;
 }
 
 .dog img {
@@ -44,9 +46,12 @@ h1 {
   width: 100%;
   max-width: 350px;
   height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
   margin: 0 auto 14px;
   border-radius: 9px;
   border: 1px solid #56775a;
+  background: #142f20;
 }
 
 .info {
@@ -92,6 +97,8 @@ h1 {
 <img
 src="IMG_20261224_164005.png"
 alt="Jaguar"
+width="350"
+height="350"
 loading="eager"
 fetchpriority="high"
 decoding="async">
@@ -108,6 +115,8 @@ decoding="async">
 <img
 src="IMG_20261224_163158.png"
 alt="Eliot"
+width="350"
+height="350"
 loading="lazy"
 decoding="async">
 <div class="info">
@@ -123,6 +132,8 @@ decoding="async">
 <img
 src="IMG_20261224_165606.png"
 alt="Neo"
+width="350"
+height="350"
 loading="lazy"
 decoding="async">
 <div class="info">
@@ -138,6 +149,8 @@ decoding="async">
 <img
 src="IMG_20261224_182324.png"
 alt="Fanta"
+width="350"
+height="350"
 loading="lazy"
 decoding="async">
 <div class="info">
@@ -153,6 +166,8 @@ decoding="async">
 <img
 src="IMG_20261224_185035.png"
 alt="Nektarina"
+width="350"
+height="350"
 loading="lazy"
 decoding="async">
 <div class="info">
